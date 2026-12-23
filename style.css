@@ -2,3 +2,37 @@
 @media(max-width:850px){.nav{gap:16px}.nav a{font-size:10px}.hero{grid-template-columns:1fr;padding-top:60px}.hero-art{height:390px}.hero-copy{max-width:700px}.wave-layout{gap:35px}.feature{padding:22px}.format-card{grid-template-columns:80px 1fr 15px;gap:12px}.format-art{height:95px}.mood-panel{padding:35px;gap:25px}}
 @media(max-width:640px){.header{height:68px;padding:0 5%}.menu-toggle{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#111;padding:20px 5% 25px;flex-direction:column;align-items:stretch;gap:18px}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{padding-top:48px;padding-bottom:48px;gap:25px}.hero h1{font-size:57px;letter-spacing:-4px}.hero-lead{font-size:14px}.hero-art{height:340px}.section{padding:75px 0}.section-heading{display:block}.section-heading p{margin-top:20px}.section-heading h2,.wave-copy h2,.mood-copy h2,.plus-layout h2,.final-cta h2{font-size:43px;letter-spacing:-2px}.feature-grid,.format-grid{grid-template-columns:1fr}.feature{min-height:270px}.wave-section{padding:70px 0}.wave-layout{grid-template-columns:1fr;gap:20px}.wave-visual{height:310px}.wave-halo{width:245px;height:245px}.wave-copy{padding-bottom:15px}.format-card{grid-template-columns:100px 1fr 20px}.format-art{height:105px}.mood-section{padding-bottom:75px}.mood-panel{grid-template-columns:1fr;padding:28px 20px;gap:20px}.mood-options{grid-template-columns:1fr 1fr}.plus-section{padding:75px 0}.plus-layout{grid-template-columns:1fr;gap:45px}.plus-sticker{width:220px;height:220px}.plus-sticker span{font-size:75px}.plus-sticker b{font-size:27px}.faq-section{padding:75px 0}.faq-list{margin:30px 0 0}.final-cta{padding-bottom:60px}.final-cta-inner{padding:60px 18px}.final-star{font-size:60px;right:3%;top:4%}.footer{flex-direction:column;align-items:flex-start;padding:30px 5%}.footer-links{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+.header .section-shell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+
+.section-heading h1 {
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin: 16px 0;
+}
+
+.feature h2 {
+    font-size: 20px;
+    line-height: 1.3;
+    margin: 0 0 15px;
+    letter-spacing: -0.5px;
+}
+
+.feature p {
+    max-width: 100%;
+}
+
+@media (max-width: 640px) {
+    .header .section-shell {
+        width: 90%;
+    }
+
+    .section-heading h1 {
+        font-size: 38px;
+    }
+}
