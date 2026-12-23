@@ -5,17 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Информация об обработке персональных данных на учебном промо-сайте Яндекс Музыки.">
+    <meta name="theme-color" content="#111111">
     <title>Политика конфиденциальности — Яндекс Музыка</title>
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="logo-mark.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header class="header">
         <div class="section-shell">
-            <a href="index.html" class="brand">
-                <span class="brand-mark">Я</span>
-                <span>Музыка</span>
+            <a href="index.html" class="brand" aria-label="Яндекс Музыка — на главную">
+                <img class="brand-mark" src="logo-mark.png" alt="" style="transform:none;object-fit:contain;">
+                <span>Яндекс <b>Музыка</b></span>
             </a>
 
             <nav class="nav">
@@ -28,13 +32,15 @@
 
     <main class="section section-shell">
         <div class="section-heading">
-            <span class="section-kicker">Информация о проекте</span>
-            <h1>Политика конфиденциальности</h1>
-            <p>
-                Настоящая страница содержит информацию об обработке
-                персональных данных при использовании учебного
-                промо-сайта, посвящённого сервису «Яндекс Музыка».
-            </p>
+            <div>
+                <span class="section-kicker">ИНФОРМАЦИЯ О ПРОЕКТЕ</span>
+                <h1>Политика конфиденциальности</h1>
+                <p>
+                    Настоящая страница содержит информацию об обработке
+                    персональных данных при использовании учебного
+                    промо-сайта, посвящённого сервису «Яндекс Музыка».
+                </p>
+            </div>
         </div>
 
         <div class="feature-grid">
@@ -112,14 +118,21 @@
     </main>
 
     <footer class="footer">
-        <div class="section-shell">
-            <p>Учебный проект. Не является официальным сайтом Яндекс Музыки.</p>
-            <div class="footer-links">
-                <a href="index.html">Главная</a>
-                <a href="https://music.yandex.ru/" target="_blank" rel="noopener noreferrer">
-                    Яндекс Музыка
-                </a>
-            </div>
+        <a class="brand" href="index.html" aria-label="Яндекс Музыка — на главную">
+            <img class="brand-mark" src="logo-mark.png" alt="" style="transform:none;object-fit:contain;">
+            <span>Яндекс <b>Музыка</b></span>
+        </a>
+
+        <p>
+            Учебный проект. Не является официальным сайтом
+            Яндекс Музыки и не представляет интересы компании Яндекс.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Главная</a>
+            <a href="https://music.yandex.ru/" target="_blank" rel="noopener noreferrer">
+                Яндекс Музыка
+            </a>
         </div>
     </footer>
 
