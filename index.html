@@ -7,25 +7,21 @@
   <meta name="description" content="Яндекс Музыка — музыкальный сервис с персональными рекомендациями, подборками, подкастами и аудиокнигами. Найди музыку под своё настроение.">
   <meta name="theme-color" content="#111111">
   <title>Яндекс Музыка — музыка под твоё настроение</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="logo-mark.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header class="header">
   <a class="brand" href="#top" aria-label="Яндекс Музыка — на главную">
-    <span class="brand-mark" aria-hidden="true">
-      <i></i><i></i><i></i><i></i><i></i>
-    </span>
+    <img class="brand-mark" src="logo-mark.png" alt="" style="transform:none;object-fit:contain;">
     <span>Яндекс <b>Музыка</b></span>
   </a>
 
   <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
-
   <nav class="nav" id="nav">
     <a href="#features">Возможности</a>
     <a href="#wave">Моя волна</a>
@@ -37,7 +33,6 @@
 </header>
 
 <main id="top">
-
   <!-- ПЕРВЫЙ ЭКРАН -->
   <section class="hero section-shell">
     <div class="hero-copy">
@@ -52,7 +47,6 @@
         Слушай любимые треки, открывай новых исполнителей и находи музыку
         под своё настроение благодаря персональным рекомендациям.
       </p>
-
       <div class="hero-actions">
         <a class="button button-yellow" href="https://music.yandex.ru/" target="_blank" rel="noopener">
           Слушать музыку <span>↗</span>
@@ -67,7 +61,6 @@
         Персональные рекомендации и разные форматы аудио
       </div>
     </div>
-
     <div class="hero-art" aria-label="Абстрактная музыкальная графика">
       <div class="orb orb-one"></div>
       <div class="orb orb-two"></div>
@@ -81,7 +74,6 @@
           <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
         </div>
       </div>
-
       <div class="floating-card card-bottom">
         <span class="cover cover-a">♫</span>
         <span>
@@ -112,7 +104,6 @@
         сервис поможет найти подходящий контент.
       </p>
     </div>
-
     <div class="feature-grid">
       <article class="feature feature-dark">
         <div class="feature-icon">♫</div>
@@ -127,7 +118,6 @@
         </a>
         <div class="wave-lines"></div>
       </article>
-
       <article class="feature feature-yellow">
         <div class="feature-icon">✳</div>
         <span class="feature-tag">02 / ПЕРСОНАЛИЗАЦИЯ</span>
@@ -139,7 +129,6 @@
         <a href="#wave" class="text-link">Узнать о «Моей волне» ↓</a>
         <div class="sunburst">✳</div>
       </article>
-
       <article class="feature feature-lilac">
         <div class="feature-icon">◖</div>
         <span class="feature-tag">03 / АУДИОФОРМАТЫ</span>
@@ -168,7 +157,6 @@
           <i></i><i></i><i></i><i></i>
         </div>
       </div>
-
       <div class="wave-copy">
         <span class="section-kicker">ПЕРСОНАЛЬНЫЕ РЕКОМЕНДАЦИИ</span>
         <h2>Твоя музыка.<br><em>Твоя «Моя волна».</em></h2>
@@ -178,7 +166,6 @@
           Рекомендации помогают находить музыку с учётом твоих предпочтений
           и действий в сервисе.
         </p>
-
         <ul class="check-list">
           <li>Помогает открывать новых исполнителей</li>
           <li>Подстраивается под музыкальные предпочтения</li>
@@ -204,7 +191,6 @@
         переключайся между форматами.
       </p>
     </div>
-
     <div class="format-grid">
       <a class="format-card format-music" href="https://music.yandex.ru/" target="_blank" rel="noopener">
         <div class="format-art art-music"><span>♫</span></div>
@@ -215,7 +201,6 @@
         </div>
         <b>↗</b>
       </a>
-
       <a class="format-card format-podcast" href="https://music.yandex.ru/" target="_blank" rel="noopener">
         <div class="format-art art-podcast"><span>◉</span></div>
         <div>
@@ -225,7 +210,6 @@
         </div>
         <b>↗</b>
       </a>
-
       <a class="format-card format-book" href="https://music.yandex.ru/" target="_blank" rel="noopener">
         <div class="format-art art-book"><span>▤</span></div>
         <div>
@@ -249,7 +233,6 @@
           с чего начать музыкальный день.
         </p>
       </div>
-
       <div class="mood-widget">
         <div class="mood-options" role="group" aria-label="Выберите настроение">
           <button class="mood-option active" data-mood="focus">🎧 Сосредоточиться</button>
@@ -257,7 +240,6 @@
           <button class="mood-option" data-mood="calm">☁️ Выдохнуть</button>
           <button class="mood-option" data-mood="discover">✨ Открыть новое</button>
         </div>
-
         <div class="mood-result" aria-live="polite">
           <small>ТВОЙ СЦЕНАРИЙ</small>
           <strong id="mood-title">Спокойный ритм для фокуса</strong>
@@ -287,7 +269,6 @@
           Узнать о подписке ↗
         </a>
       </div>
-
       <div class="plus-sticker">
         <span>Я</span>
         <b>ПЛЮС</b>
@@ -308,7 +289,6 @@
         Сервис объединяет разные способы слушать и открывать аудиоконтент.
       </p>
     </div>
-
     <div class="feature-grid">
       <article class="feature feature-dark">
         <div class="feature-icon">✳</div>
@@ -319,7 +299,6 @@
           и исполнителей с учётом музыкальных предпочтений.
         </p>
       </article>
-
       <article class="feature feature-yellow">
         <div class="feature-icon">♫</div>
         <span class="feature-tag">РАЗНООБРАЗИЕ</span>
@@ -329,7 +308,6 @@
           выбирать контент под разные ситуации.
         </p>
       </article>
-
       <article class="feature feature-lilac">
         <div class="feature-icon">◖</div>
         <span class="feature-tag">УДОБСТВО</span>
@@ -354,7 +332,6 @@
         в возможностях сервиса.
       </p>
     </div>
-
     <div class="faq-list">
       <details>
         <summary>Что такое «Моя волна»?<span>＋</span></summary>
@@ -363,7 +340,6 @@
           композиции с учётом музыкальных предпочтений и действий слушателя.
         </p>
       </details>
-
       <details>
         <summary>Можно ли слушать не только музыку?<span>＋</span></summary>
         <p>
@@ -372,7 +348,6 @@
           может зависеть от условий сервиса.
         </p>
       </details>
-
       <details>
         <summary>Нужна ли подписка?<span>＋</span></summary>
         <p>
@@ -381,7 +356,6 @@
           лучше проверять на официальном сайте.
         </p>
       </details>
-
       <details>
         <summary>Где узнать актуальную стоимость Яндекс Плюса?<span>＋</span></summary>
         <p>
@@ -408,10 +382,8 @@
 
 <!-- ПОДВАЛ САЙТА -->
 <footer class="footer">
-  <a class="brand" href="#top">
-    <span class="brand-mark">
-      <i></i><i></i><i></i><i></i><i></i>
-    </span>
+  <a class="brand" href="#top" aria-label="Яндекс Музыка — на главную">
+    <img class="brand-mark" src="logo-mark.png" alt="" style="transform:none;object-fit:contain;">
     <span>Яндекс <b>Музыка</b></span>
   </a>
 
@@ -420,7 +392,6 @@
     Яндекс Музыки и не представляет интересы компании Яндекс.
     Сайт не собирает и не передаёт персональные данные посетителей.
   </p>
-
   <div class="footer-links">
     <a href="https://music.yandex.ru/" target="_blank" rel="noopener">
       Официальный сервис ↗
